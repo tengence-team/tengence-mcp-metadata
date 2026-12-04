@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.tengence/mcp",
   "title": "Tengence MCP: search, insight and dataset operations",
-  "description": "Tengence MCP exposes site search, insight analytics and dataset operations for e-commerce sites and brands as a single remote endpoint with 12 task-oriented tools. OAuth 2.1 with PKCE; stateless Streamable HTTP.",
+  "description": "Search, insight analytics and dataset operations for Tengence e-commerce sites and brands.",
   "version": "0.1.0",
   "websiteUrl": "https://www.tengence.com/en/mcp",
   "repository": {
